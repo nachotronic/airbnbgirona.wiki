@@ -1,1 +1,1 @@
-Welcome to the airbnbgirona wiki!
+Comencem!
