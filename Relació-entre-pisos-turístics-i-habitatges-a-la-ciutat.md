@@ -19,4 +19,6 @@ http://terra.girona.cat/opendata/dataset/sectors
 
 ## 3 Quines eines necessito preparar les dades? Quins passos he de seguir?
 
+Base de dades
+
 ## 4 Quines eines faig servir per les visualitzacions? Quins passos he de seguir?
