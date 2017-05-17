@@ -38,3 +38,7 @@ El 75 % de los anfitriones de Palma que se anuncian en Airbnb tiene solo un anun
 
 
 La empresa de alquiler afirma que Palma lleva años sufriendo "tensiones en los precios de la vivienda" y ha recordado que la Asociación de Promotores de Vivienda de Baleares ya advirtió de que las islas iban a sufrir una escasez de vivienda disponible y en 2012 dijo que las pocas promociones que se estaban llevando a cabo generarían graves dificultades para poder contener los precios.
+
+También ponen pisos en el mar
+
+https://www.google.com/maps/d/u/0/viewer?mid=1SpimLBl-0UQPZFUQE83Txoe8DpI&ll=38.86960494760417%2C1.3419462322692652&z=14
