@@ -13,7 +13,7 @@ http://www.keepneighborhoodsfirst.org/strproblem
 
 Podem veure els problemes que genera AirBnb
 
-Mallorca
+## Mallorca
 
 Cálculos
 
