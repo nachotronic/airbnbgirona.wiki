@@ -1,5 +1,5 @@
 
-## 1 Quin anàlisis no visualització contesta a la pregunta?
+## 1 Quin anàlisis o visualització contesta a la pregunta?
 
 ## 2 Quines dades necessito i on les trobo?
 
