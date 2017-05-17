@@ -10,7 +10,9 @@ Un mapa amb la densitat de pisos turístics en relació amb el total d'habitatge
 
 El total de pisos turístics: Les dades de Tom
 
-El total d'habitatges a la ciutat? He enviat una pregunta a l'oficina d'habitatge
+El total d'habitatges a la ciutat? 
+
+http://terra.girona.cat/apps/observatori/indicadors/urbanisme-i-habitatge/habitatge/nombre-dhabitatges/
 
 Un mapa amb els sectors de la ciutat: a l'open data de Girona
 
