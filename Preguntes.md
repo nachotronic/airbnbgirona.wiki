@@ -14,6 +14,8 @@ Quants estan regularitzats
 
 Tenim mapa. Falta afegir dades de total habitatges a cada sector
 
+## A quin carrer està?
+
 ## Com han crescut durant el temps
 
 una grafica de barres 
