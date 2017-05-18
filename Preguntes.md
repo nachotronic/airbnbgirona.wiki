@@ -16,7 +16,13 @@ Tenim mapa. Falta afegir dades de total habitatges a cada sector
 
 ## A quin carrer està?
 
-Necessito llista carrers i shp carrers
+Fet el mapa amb els carrers que tenen al menys 3. Fet a ma per la codificació errònia de les dades dels eixos de l'ajuntament.
+
+Per saber el nombre de pisos per carrer, es va fer mitjantçant un taula dinàmica i diverses fòrmules de Excel sobre la taura raw
+
+
+https://cartonacho.carto.com/builder/d1bf3026-3c20-11e7-a45e-0ecd1babdde5/embed
+
 
 ## Com han crescut durant el temps
 
