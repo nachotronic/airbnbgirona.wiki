@@ -16,6 +16,8 @@ Tenim mapa. Falta afegir dades de total habitatges a cada sector
 
 ## A quin carrer està?
 
+Necessito llista carrers i shp carrers
+
 ## Com han crescut durant el temps
 
 una grafica de barres 
