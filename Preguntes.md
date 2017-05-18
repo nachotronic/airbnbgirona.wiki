@@ -10,7 +10,7 @@ Ho tenim
 
 Quants estan regularitzats
 
-## A quin barri estan
+## A quin barri estan / Sector / secció censal
 
 Tenim mapa. Falta afegir dades de total habitatges a cada sector
 
