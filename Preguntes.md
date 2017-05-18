@@ -1,10 +1,10 @@
 ## Preu dels habitatges
 
-Es poden fer per franges de preus
+Es poden fer per franges de preus amb les dades de Tom
 
 ## Quants propietaris
 
-Ho tenim
+Ho tenim gràcies a dades Tom ja que les dades de l'ajuntament respecte al nom comercial no són exhastives
 
 ## Quants són legals
 
@@ -12,7 +12,11 @@ Quants estan regularitzats
 
 ## A quin barri estan / Sector / secció censal
 
-Tenim mapa. Falta afegir dades de total habitatges a cada sector
+Tenim mapa(S). Falta afegir dades de total habitatges a cada sector
+
+Seccio censal amb dades ajuntament
+
+Sectors: Amb les dades Tom
 
 ## A quin carrer està?
 
@@ -26,6 +30,6 @@ https://cartonacho.carto.com/builder/d1bf3026-3c20-11e7-a45e-0ecd1babdde5/embed
 
 ## Com han crescut durant el temps
 
-una grafica de barres 
+una grafica de barres . Dades de l'ajuntament de viva veu. Font DdG
 
 ## Què passa a d'altres ciutats? Berlín, Donosti, Palma, Barcelona, Madrid, Nova York, Ciutat del Cap
