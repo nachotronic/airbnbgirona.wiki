@@ -42,3 +42,7 @@ La empresa de alquiler afirma que Palma lleva años sufriendo "tensiones en los 
 También ponen pisos en el mar
 
 https://www.google.com/maps/d/u/0/viewer?mid=1SpimLBl-0UQPZFUQE83Txoe8DpI&ll=38.86960494760417%2C1.3419462322692652&z=14
+
+## EL ESPAÑOL
+
+http://datos.elespanol.com/proyectos/airbnb/
