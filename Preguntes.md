@@ -33,3 +33,7 @@ https://cartonacho.carto.com/builder/d1bf3026-3c20-11e7-a45e-0ecd1babdde5/embed
 una grafica de barres . Dades de l'ajuntament de viva veu. Font DdG
 
 ## Què passa a d'altres ciutats? Berlín, Donosti, Palma, Barcelona, Madrid, Nova York, Ciutat del Cap
+
+
+## Localizar hoteles y compararlos con pisos
+
