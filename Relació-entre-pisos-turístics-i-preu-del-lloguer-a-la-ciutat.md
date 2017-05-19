@@ -1,0 +1,1 @@
+Podem obtenir dades de idealista, fotocasa, incasol o similars.
