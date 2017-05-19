@@ -1,0 +1,1 @@
+Hem de conèixer el preu dels pisos turístics de la ciutat. Ens permetrà conèixer qui volum de negoci suposa el lloguer vacacional a la ciutat.
