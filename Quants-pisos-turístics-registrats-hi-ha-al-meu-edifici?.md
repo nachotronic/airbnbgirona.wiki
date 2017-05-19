@@ -17,8 +17,18 @@ De totes maneres, aquestes dades fan referència a finals de l'exercici 2016, i 
 
 L'anàlisi de dades es farà amb gestors com Excel i LibreOffice. En primer lloc obtindrem el nombre d'habitatges d'ús turístic que han demanat el seu registre. El que farem es aplicar un filtre sobre la base de dades general per aïllar-los de la resta d'activitats. 
 
-Un cop obtinguda la llista neta, trobarem les adreces úniques per trobar quines es repeteixen i poder saber quants hi ha a cada edifici. 
+Un cop obtinguda la llista neta, trobarem les adreces úniques per trobar quines es repeteixen i poder saber quants hi ha a cada edifici. Per això utilitzem l'eina d'eliminar casos repetits. Farem una consulta nova amb CONTAR.SI de este modo. 
+
+> =CONTAR.SI($F:$F43;V2)
+
+Així podrem saber quantes vegades es repeteixen cada grup de coordenades (X,Y) i per tant el nombre d'habitatges turístics en una determinada adreça. 
 
 ## 4 Quines eines faig servir per les visualitzacions? Quins passos he de seguir?
 
 Un cop obtingut un llistat amb les adreces úniques i el nombre de pisos a cada una, farem una visualització amb CARTO. 
+
+Farem una capa amb el .zip que ens hem baixat del catastre. I una capa nova amb la base de dades de les adreces amb el nombre de pisos a cadascuna. 
+
+Farem servir les eines d'anàlisi de CARTO, Intersect second Layer. Des de la capa del cadastre, escollirem la capa amb les dades dels pisos i així aconseguim que ens aïlli els edificis amb pisos registrats on coincideixen les coordenades de les dues bases de dades. El que ens permetrà pintar-les d'un color diferent. 
+
+També farem una capa amb punts, la grandària dels quals dependrà de la quantitat de pisos que existeixin a cada edifici, per poder conèixer quins són aquells que en tenen més.
