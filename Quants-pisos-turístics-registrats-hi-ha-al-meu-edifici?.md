@@ -19,7 +19,10 @@ L'anàlisi de dades es farà amb gestors com Excel i LibreOffice. En primer lloc
 
 Un cop obtinguda la llista neta, trobarem les adreces úniques per trobar quines es repeteixen i poder saber quants hi ha a cada edifici. Per això utilitzem l'eina d'eliminar casos repetits. Farem una consulta nova amb CONTAR.SI de este modo. 
 
-> =CONTAR.SI($F:$F43;V2)
+> =CONTAR.SI($F2:$F343;V2)
+
+on V es la columna dels noms de carrer únics i F la columna amb tots els casos de carrers.
+
 
 Així podrem saber quantes vegades es repeteixen cada grup de coordenades (X,Y) i per tant el nombre d'habitatges turístics en una determinada adreça. 
 
