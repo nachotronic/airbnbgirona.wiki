@@ -37,3 +37,4 @@ una grafica de barres . Dades de l'ajuntament de viva veu. Font DdG
 
 ## Localizar hoteles y compararlos con pisos
 
+## Quants són apartaments sencers / habitacions
