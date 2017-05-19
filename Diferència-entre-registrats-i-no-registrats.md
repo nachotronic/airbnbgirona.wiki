@@ -1,0 +1,1 @@
+Hem de trobar quants pisos il·legals hi ha a la ciutat.
