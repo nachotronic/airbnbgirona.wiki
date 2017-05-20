@@ -34,6 +34,10 @@ una grafica de barres . Dades de l'ajuntament de viva veu. Font DdG
 
 ## Què passa a d'altres ciutats? Berlín, Donosti, Palma, Barcelona, Madrid, Nova York, Ciutat del Cap
 
+Tinc una taula comparativa amb diferents paràmetres comparables
+
+
+
 
 ## Localizar hoteles y compararlos con pisos
 
