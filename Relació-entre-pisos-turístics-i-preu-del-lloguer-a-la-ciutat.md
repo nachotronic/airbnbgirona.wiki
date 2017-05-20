@@ -14,7 +14,7 @@ Un gràfic de línies ens permet conèixer l'evolució del preu del lloguer per 
 
 Les dades del preu del lloguer a la web de fotocasa.es. S'han fet peticions a d'altres portals com idealista.es
 
-Hem fet una base de dades pròpia que es pot trobar al repositori. 
+Hem fet una base de dades pròpia que es pot trobar al repositori. `precios_alquiler_barrios_mesos0416.csv`
 
 ## 3 Quines eines necessito preparar les dades? Quins passos he de seguir?
 
