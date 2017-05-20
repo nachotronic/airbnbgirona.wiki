@@ -36,6 +36,8 @@ una grafica de barres . Dades de l'ajuntament de viva veu. Font DdG
 
 Tinc una taula comparativa amb diferents paràmetres comparables a la secció CODE.
 
+comparacio_ciutats.csv
+
 ## Localizar hoteles y compararlos con pisos
 
 ## Quants són apartaments sencers / habitacions
