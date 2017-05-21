@@ -6,6 +6,14 @@ Hem de trobar quants pisos il·legals hi ha a la ciutat.
 
 ## 2 Quines dades necessito i on les trobo?
 
+Tenim 3 bases de dades:
+
+* Ajuntament oficials: Actualment tenim les de 31/12/2016. Surten 342 registrats. La regidora parla de 362. Estan demanades les dades actualitzades.
+
+* Tom: Dades Inside: surten 392
+
+* Murray: dades Inside: Surten 342, menys dels declarats tenint en compte les habitacions, el que no es gaire il·lustratiu. Farem servir les de Tom.
+
 ## 3 Quines eines necessito preparar les dades? Quins passos he de seguir?
 
 ## 4 Quines eines faig servir per les visualitzacions? Quins passos he de seguir?
