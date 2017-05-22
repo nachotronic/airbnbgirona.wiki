@@ -10,6 +10,8 @@ Tenim 3 bases de dades:
 
 * Ajuntament oficials: Actualment tenim les de 31/12/2016. Surten 342 registrats. La regidora parla de 362. Estan demanades les dades actualitzades.
 
+* Una quarta base de dades: directament de la Gene. Hi ha registrats 365. **NOVA**
+
 * Tom: Dades Inside: surten 392
 
 * Murray: dades Inside: Surten 342, menys dels declarats tenint en compte les habitacions, el que no es gaire il·lustratiu. Farem servir les de Tom.
