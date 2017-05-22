@@ -14,6 +14,8 @@ Tenim 3 bases de dades:
 
 (NO geolocalitzada, hauria de destriar-la de la de l'Ajuntament)
 
+Per a geolocalitzar: http://www.freegeocoding.com/batch.php
+
 * Tom: Dades Inside: surten 392
 
 * Murray: dades Inside: Surten 342, menys dels declarats tenint en compte les habitacions, el que no es gaire il·lustratiu. Farem servir les de Tom.
