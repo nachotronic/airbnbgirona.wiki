@@ -10,7 +10,9 @@ Tenim 3 bases de dades:
 
 * Ajuntament oficials: Actualment tenim les de 31/12/2016. Surten 342 registrats. La regidora parla de 362. Estan demanades les dades actualitzades.
 
-* Una quarta base de dades: directament de la Gene. Hi ha registrats 365. **NOVA**
+* Una quarta base de dades: directament de la Gene. Hi ha registrats 365. **NOVA** 
+
+(NO geolocalitzada, hauria de destriar-la de la de l'Ajuntament)
 
 * Tom: Dades Inside: surten 392
 
