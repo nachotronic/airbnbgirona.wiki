@@ -10,7 +10,7 @@ Quadre de dades.
 
 Dades de preus d'allotjaments. Les dades de Tom i les de Murray contenen aquestes dades. 
 
-## 3 Quines eines necessito preparar les dades? Quins passos he de seguir?
+## 3 Quines eines necessito preparar les dades?
 
 Oferir un quadre gràfic explicatiu.
 
